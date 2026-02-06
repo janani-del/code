@@ -11,20 +11,20 @@ console.log(location);
 
 // let (ESP6), Block scoped, reassing of data is possible and redeclar of variable is not possible
 
-let firstName = "Bala"
+let firstName = "Janani"
 console.log("My Name is",firstName);
-firstName = "Balamurugan"
+firstName = "Janaghapriya"
 console.log("My full name is",firstName);
 
 // Const  reassing of data and redeclar of variable is not possible
-const age = 36
+const age = 22
 console.log(age);
 //age = 37 //TypeError: Assignment to constant variable.
 console.log(age);
 
 
 //type of variable
-var i = "Bala"
+var i = "Gokul"
 console.log(typeof(i));
 
 var i = 10

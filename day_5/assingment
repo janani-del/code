@@ -8,7 +8,7 @@ const getAge = () => {
 
 const checkEligibility = (inputAge) => {
     if (inputAge >= 18) {
-        console.log("Eligible for voting");
+        console.log("Eligible for the voting ");
     } else {
         console.log("Not eligible for voting");
     }

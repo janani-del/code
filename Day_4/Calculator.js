@@ -16,7 +16,7 @@ function sub(m,n)
 }
 
 //multiply with parameter method default value 
-function multiply (i=60,j=30)
+function multiply (i=50,j=30)
 {
 let multiply =i*j
 console.log(multiply);
